@@ -1,0 +1,6 @@
+{
+  "build": 124,
+  "version": "1.2.4-dev",
+  "url": "https://raw.githubusercontent.com/youngDan12/garageguard-firmware/main/firmwareBuild1_2_4_dev.ino.bin",
+  "notes": "First GitHub OTA test"
+}
