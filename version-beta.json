@@ -1,6 +1,6 @@
 {
-  "build": 133,
-  "version": "1.2.13-dev",
-  "url": "https://raw.githubusercontent.com/youngDan12/garageguard-firmware/main/firmwareBuild1_2_13_dev.ino.bin",
+  "build": 134,
+  "version": "1.2.14-dev",
+  "url": "https://raw.githubusercontent.com/youngDan12/garageguard-firmware/main/firmwareBuild1_2_14_dev.ino.bin",
   "notes": "Second door add-on (ESP-NOW)"
 }
