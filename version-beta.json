@@ -1,6 +1,6 @@
 {
-  "build": 128,
-  "version": "1.2.8-dev",
+  "build": 129,
+  "version": "1.2.9-dev",
   "url": "https://raw.githubusercontent.com/youngDan12/garageguard-firmware/main/firmwareBuild1_2_8_dev.ino.bin",
   "notes": "Second door add-on (ESP-NOW)"
 }
